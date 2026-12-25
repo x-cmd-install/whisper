@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 115,416 · **Forks**: 14,000 · **Open issues**: 0 · **Contributors**: 90
+- **Stars**: 115,513 · **Forks**: 14,014 · **Open issues**: 0 · **Contributors**: 90
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 124 · **Open PRs**: 223 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 171
+- **Releases**: 13 · **Merged PRs**: 124 · **Open PRs**: 225 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 34 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 45 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 70 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 3 | 97 | 0 | 0 | 3 |
-| 360d | 2025-12-29 | 0 | 5 | 118 | 0 | 0 | 5 |
-| last720d | 2025-01-03 | 1 | 14 | 154 | 0 | 0 | 21 |
+| 30d | 2026-11-25 | 0 | 0 | 36 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 46 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 71 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 3 | 98 | 0 | 0 | 3 |
+| 360d | 2025-12-30 | 0 | 5 | 120 | 0 | 0 | 5 |
+| last720d | 2025-01-04 | 1 | 11 | 156 | 0 | 0 | 21 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for whisper lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:06:40Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:43Z._
