@@ -1,25 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: openai-whisper
-  visiblename: whisper
-  version: "20250625"
-  origversion: null
-  status: newest
-  summary: General-purpose speech recognition model
-  maintainers:
-    - info@niklas-steffen.de
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: whisper
-  visiblename: whisper
-  version: 2.0.1
-  origversion: null
-  status: legacy
-  summary: Short read sequence mapper
-  maintainers:
-    - cu@cua0.org
-  licenses:
-    - GPL-3.0
 - repo: aix_osp
   srcname: whisper
   visiblename: whisper
@@ -126,17 +104,6 @@
   licenses:
     - GPL-3.0
 - repo: nix_stable_24_11
-  srcname: whisper
-  visiblename: whisper
-  version: 2.0.1
-  origversion: null
-  status: legacy
-  summary: Short read sequence mapper
-  maintainers:
-    - cu@cua0.org
-  licenses:
-    - GPL-3.0
-- repo: nix_stable_24_11
   srcname: openai-whisper
   visiblename: whisper
   version: "20240930"
@@ -148,6 +115,28 @@
     - info@niklas-steffen.de
   licenses:
     - MIT
+- repo: nix_stable_24_11
+  srcname: whisper
+  visiblename: whisper
+  version: 2.0.1
+  origversion: null
+  status: legacy
+  summary: Short read sequence mapper
+  maintainers:
+    - cu@cua0.org
+  licenses:
+    - GPL-3.0
+- repo: nix_stable_25_05
+  srcname: whisper
+  visiblename: whisper
+  version: 2.0.1
+  origversion: null
+  status: legacy
+  summary: Short read sequence mapper
+  maintainers:
+    - cu@cua0.org
+  licenses:
+    - GPL-3.0
 - repo: nix_stable_25_05
   srcname: openai-whisper
   visiblename: whisper
@@ -160,7 +149,7 @@
     - info@niklas-steffen.de
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: nix_stable_25_11
   srcname: whisper
   visiblename: whisper
   version: 2.0.1
@@ -171,6 +160,17 @@
     - cu@cua0.org
   licenses:
     - GPL-3.0
+- repo: nix_stable_25_11
+  srcname: openai-whisper
+  visiblename: whisper
+  version: "20250625"
+  origversion: null
+  status: newest
+  summary: General-purpose speech recognition model
+  maintainers:
+    - info@niklas-steffen.de
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: openai-whisper
   visiblename: whisper
@@ -182,3 +182,15 @@
     - info@niklas-steffen.de
   licenses:
     - MIT
+- repo: vaur
+  srcname: whisper-git
+  binname: whisper-git
+  visiblename: whisper-git
+  version: 0.3.6
+  origversion: 0.3.6-1
+  status: rolling
+  summary: GPU-accelerated Git client built in Rust with Vulkan
+  maintainers:
+    - computer-whisper@aur
+  licenses:
+    - MIT OR Apache-2.0
