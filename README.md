@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 115,513 · **Forks**: 14,014 · **Open issues**: 0 · **Contributors**: 90
+- **Stars**: 115,627 · **Forks**: 14,037 · **Open issues**: 0 · **Contributors**: 90
 
 ## Totals (cumulative)
 
@@ -56,12 +56,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 36 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 46 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 71 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 3 | 98 | 0 | 0 | 3 |
-| 360d | 2025-12-30 | 0 | 5 | 120 | 0 | 0 | 5 |
-| last720d | 2025-01-04 | 1 | 11 | 156 | 0 | 0 | 21 |
+| 30d | 2026-11-26 | 0 | 0 | 36 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 46 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 71 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 3 | 98 | 0 | 0 | 3 |
+| 360d | 2025-12-31 | 0 | 5 | 120 | 0 | 0 | 5 |
+| last720d | 2025-01-05 | 1 | 11 | 156 | 0 | 0 | 17 |
+
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/whisper). **2** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -72,4 +76,4 @@ Install metadata for whisper lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:43Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:55:46Z._
