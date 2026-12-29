@@ -43,13 +43,13 @@
   "body": "",
   "reactions": {
     "url": "https://api.github.com/repos/openai/whisper/releases/227870897/reactions",
-    "total_count": 202,
-    "+1": 119,
+    "total_count": 205,
+    "+1": 121,
     "-1": 0,
     "laugh": 14,
     "hooray": 18,
     "confused": 0,
-    "heart": 14,
+    "heart": 15,
     "rocket": 15,
     "eyes": 22
   }
